@@ -1,0 +1,72 @@
+**********************
+PowerShell transcript start
+Start time: 20260303132135
+Username: DESKTOP-T1QTE0N\kouta
+RunAs User: DESKTOP-T1QTE0N\kouta
+Configuration Name: 
+Machine: DESKTOP-T1QTE0N (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Program Files\WindowsApps\Microsoft.PowerShell_7.5.4.0_x64__8wekyb3d8bbwe\pwsh.dll
+Process ID: 32760
+PSVersion: 7.5.4
+PSEdition: Core
+GitCommitId: 7.5.4
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is C:\educure-docker\log.txt
+PS C:\educure-docker> docker ps
+failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if th
+e daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.
+PS C:\educure-docker> docker ps
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+PS C:\educure-docker> docker compose exec php bash
+time="2026-03-03T13:37:22+09:00" level=warning msg="C:\\educure-docker\\docker-compose.yml: the attribute `version` is o
+bsolete, it will be ignored, please remove it to avoid potential confusion"
+service "php" is not running
+PS C:\educure-docker> docker compose up -d
+time="2026-03-03T13:38:55+09:00" level=warning msg="C:\\educure-docker\\docker-compose.yml: the attribute `version` is o
+bsolete, it will be ignored, please remove it to avoid potential confusion"
+PS C:\educure-docker> docker ps
+CONTAINER ID   IMAGE         COMMAND                   CREATED        STATUS          PORTS      NAMES
+d66833582622   php:8.1-fpm   "docker-php-entrypoi…"   39 hours ago   Up 13 seconds   9000/tcp   educure-docker-php-1
+PS C:\educure-docker> docker compose exec php bash
+time="2026-03-03T13:39:16+09:00" level=warning msg="C:\\educure-docker\\docker-compose.yml: the attribute `version` is o
+bsolete, it will be ignored, please remove it to avoid potential confusion"
+root@d66833582622:/var/www/html# ls
+root@d66833582622:/var/www/html# exit
+exit
+PS C:\educure-docker> notepad docker-compose.yml
+PS C:\educure-docker> docker compose exec php bash
+
+PS C:\educure-docker> ssh-keygen
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (C:\Users\kouta/.ssh/id_ed25519):
+Created directory 'C:\\Users\\kouta/.ssh'.
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in C:\Users\kouta/.ssh/id_ed25519
+Your public key has been saved in C:\Users\kouta/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:p+vWp9Ox//Xx+0QdSqsY4tqYpyQknZNxabiHNzlGLfM kouta@DESKTOP-T1QTE0N
+The key's randomart image is:
++--[ED25519 256]--+
+|                 |
+|    . o          |
+|   o B .     . . |
+|  . X =     . o o|
+| . O B ES..  o  o|
+|  o = + .oo o  . |
+|   . . ..o o o .o|
+|    o =...o +  .=|
+|     =o+o .+ ..oB|
++----[SHA256]-----+
+PS C:\educure-docker> type $env:USERPROFILE\.ssh\id_ed25519.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILSUNXVdGvtXTYZeRkVhWZxV+rZLT0pt3scXaN9xJuLf kouta@DESKTOP-T1QTE0N
+**********************
+PowerShell transcript end
+End time: 20260303170942
+**********************
